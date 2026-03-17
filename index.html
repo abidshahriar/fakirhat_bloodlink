@@ -1,333 +1,297 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2575.5">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #6d6d6d; -webkit-text-stroke: #6d6d6d}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #6b0001; -webkit-text-stroke: #6b0001}
-    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #fb0007; -webkit-text-stroke: #fb0007}
-    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #0000ff; -webkit-text-stroke: #0000ff}
-    p.p5 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; -webkit-text-stroke: #000000}
-    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #18702b; -webkit-text-stroke: #18702b}
-    p.p7 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; -webkit-text-stroke: #000000; min-height: 16.0px}
-    p.p8 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #4d5055; -webkit-text-stroke: #4d5055}
-    span.s1 {font-kerning: none; background-color: #ecf1f7}
-    span.s2 {font-kerning: none; color: #fb0007; background-color: #ecf1f7; -webkit-text-stroke: 0px #fb0007}
-    span.s3 {font-kerning: none; color: #2a2a2a; background-color: #ecf1f7; -webkit-text-stroke: 0px #2a2a2a}
-    span.s4 {font-kerning: none; color: #000000; background-color: #ecf1f7; -webkit-text-stroke: 0px #000000}
-    span.s5 {font-kerning: none; color: #0000ff; background-color: #ecf1f7; -webkit-text-stroke: 0px #0000ff}
-    span.s6 {font-kerning: none; color: #6b0001; background-color: #ecf1f7; -webkit-text-stroke: 0px #6b0001}
-    span.s7 {font-kerning: none; color: #6f0ec3; background-color: #ecf1f7; -webkit-text-stroke: 0px #6f0ec3}
-    span.s8 {font-kerning: none; color: #093c94; background-color: #ecf1f7; -webkit-text-stroke: 0px #093c94}
-    span.s9 {font-kerning: none; color: #18702b; background-color: #ecf1f7; -webkit-text-stroke: 0px #18702b}
-    span.s10 {font-kerning: none; color: #137646; background-color: #ecf1f7; -webkit-text-stroke: 0px #137646}
-    span.s11 {font-kerning: none}
-    span.s12 {font-kerning: none; color: #4d5055; background-color: #ecf1f7; -webkit-text-stroke: 0px #4d5055}
-    span.s13 {font-kerning: none; color: #0e6e6d; background-color: #ecf1f7; -webkit-text-stroke: 0px #0e6e6d}
-    span.s14 {font-kerning: none; color: #a4450b; background-color: #ecf1f7; -webkit-text-stroke: 0px #a4450b}
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fakirhat BloodLink | Family Donor Network</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+        .glass { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); }
+        .node-label { font-size: 12px; font-weight: 600; fill: #1e293b; pointer-events: none; }
+        .link { stroke: #cbd5e1; stroke-opacity: 0.4; stroke-width: 2px; }
+        .node:hover { cursor: grab; filter: brightness(1.1); }
+    </style>
 </head>
-<body>
-<p class="p1"><span class="s1">&lt;!DOCTYPE</span><span class="s2"> html</span><span class="s1">&gt;</span></p>
-<p class="p2"><span class="s3">&lt;</span><span class="s1">html</span><span class="s4"> </span><span class="s2">lang</span><span class="s3">=</span><span class="s5">"en"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3">&lt;</span><span class="s1">head</span><span class="s3">&gt;</span></p>
-<p class="p3"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">meta</span><span class="s4"> </span><span class="s1">charset</span><span class="s3">=</span><span class="s5">"UTF-8"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">meta</span><span class="s4"> </span><span class="s2">name</span><span class="s3">=</span><span class="s1">"viewport"</span><span class="s4"> </span><span class="s2">content</span><span class="s3">=</span><span class="s1">"width=device-width, initial-scale=1.0"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">title</span><span class="s3">&gt;</span><span class="s1">Fakirhat BloodLink | Family Donor Network</span><span class="s3">&lt;/</span><span class="s6">title</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s4"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://cdn.tailwindcss.com"</span><span class="s3">&gt;&lt;/</span><span class="s6">script</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s4"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://d3js.org/d3.v7.min.js"</span><span class="s3">&gt;&lt;/</span><span class="s6">script</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">link</span><span class="s4"> </span><span class="s2">rel</span><span class="s3">=</span><span class="s1">"stylesheet"</span><span class="s4"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s1">style</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s7">@import</span><span class="s4"> </span><span class="s8">url</span><span class="s4">(</span><span class="s1">'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;display=swap'</span><span class="s4">);</span></p>
-<p class="p3"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s6">body</span><span class="s4"> { </span><span class="s1">font-family:</span><span class="s4"> </span><span class="s9">'Inter'</span><span class="s4">, </span><span class="s8">sans-serif</span><span class="s4">; </span><span class="s1">background-color:</span><span class="s4"> </span><span class="s8">#f8fafc</span><span class="s4">; }</span></p>
-<p class="p3"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s6">.glass</span><span class="s4"> { </span><span class="s1">background:</span><span class="s4"> </span><span class="s8">rgba(</span><span class="s10">255</span><span class="s4">, </span><span class="s10">255</span><span class="s4">, </span><span class="s10">255</span><span class="s4">, </span><span class="s10">0.9</span><span class="s8">)</span><span class="s4">; </span><span class="s1">backdrop-filter:</span><span class="s4"> </span><span class="s8">blur(</span><span class="s10">10px</span><span class="s8">)</span><span class="s4">; }</span></p>
-<p class="p3"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s6">.node-label</span><span class="s4"> { </span><span class="s1">font-size:</span><span class="s4"> </span><span class="s10">12px</span><span class="s4">; </span><span class="s1">font-weight:</span><span class="s4"> </span><span class="s10">600</span><span class="s4">; </span><span class="s1">fill:</span><span class="s4"> </span><span class="s8">#1e293b</span><span class="s4">; </span><span class="s1">pointer-events:</span><span class="s4"> </span><span class="s8">none</span><span class="s4">; }</span></p>
-<p class="p3"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s6">.link</span><span class="s4"> { </span><span class="s1">stroke:</span><span class="s4"> </span><span class="s8">#cbd5e1</span><span class="s4">; </span><span class="s1">stroke-opacity:</span><span class="s4"> </span><span class="s10">0.4</span><span class="s4">; </span><span class="s1">stroke-width:</span><span class="s4"> </span><span class="s10">2px</span><span class="s4">; }</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">.node:hover</span><span class="s1"> { </span><span class="s2">cursor:</span><span class="s1"> </span><span class="s8">grab</span><span class="s1">; </span><span class="s2">filter:</span><span class="s1"> </span><span class="s8">brightness(</span><span class="s10">1.1</span><span class="s8">)</span><span class="s1">; }</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">style</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3">&lt;/</span><span class="s1">head</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s3">&lt;</span><span class="s6">body</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-slate-800"</span><span class="s3">&gt;</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p8"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- Navbar --&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">nav</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"bg-red-600 text-white shadow-lg sticky top-0 z-50"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"max-w-6xl mx-auto px-4 h-16 flex items-center justify-between"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"flex items-center space-x-2"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">i</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"fas fa-hand-holding-medical text-2xl"</span><span class="s3">&gt;&lt;/</span><span class="s6">i</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">span</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-xl font-bold tracking-tight"</span><span class="s3">&gt;</span><span class="s1">Fakirhat BloodLink</span><span class="s3">&lt;/</span><span class="s6">span</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p8"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s1">&lt;!-- Navigation links removed as requested --&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s6">nav</span><span class="s3">&gt;</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">main</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"max-w-6xl mx-auto p-4 lg:p-8 space-y-12"</span><span class="s3">&gt;</span></p>
-<p class="p7"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
-<p class="p8"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">&lt;!-- Hero &amp; Graph Section --&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s6">section</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"network"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"space-y-6"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-center"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">h2</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-3xl font-extrabold text-slate-900"</span><span class="s3">&gt;</span><span class="s4">Blood Connection</span><span class="s3">&lt;/</span><span class="s6">h2</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-slate-500 mt-2"</span><span class="s3">&gt;</span><span class="s1">Visualizing connections: lines show who can donate to whom.</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p7"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden relative"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"chart-container"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"w-full h-[500px] bg-slate-50"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">svg</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"network-graph"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"w-full h-full"</span><span class="s3">&gt;&lt;/</span><span class="s6">svg</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s12">&lt;!-- Legend --&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"absolute bottom-4 left-4 glass p-4 rounded-2xl border border-slate-200 text-xs space-y-2"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"font-bold mb-2 text-slate-900"</span><span class="s3">&gt;</span><span class="s1">Blood Type Key</span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"grid grid-cols-2 gap-x-4 gap-y-1"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"flex items-center"</span><span class="s3">&gt;&lt;</span><span class="s6">span</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"w-3 h-3 rounded-full bg-red-500 mr-2"</span><span class="s3">&gt;&lt;/</span><span class="s6">span</span><span class="s3">&gt;</span><span class="s4">A Type</span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"flex items-center"</span><span class="s3">&gt;&lt;</span><span class="s6">span</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"w-3 h-3 rounded-full bg-blue-500 mr-2"</span><span class="s3">&gt;&lt;/</span><span class="s6">span</span><span class="s3">&gt;</span><span class="s4">B Type</span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"flex items-center"</span><span class="s3">&gt;&lt;</span><span class="s6">span</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"w-3 h-3 rounded-full bg-purple-500 mr-2"</span><span class="s3">&gt;&lt;/</span><span class="s6">span</span><span class="s3">&gt;</span><span class="s4">AB Type</span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"flex items-center"</span><span class="s3">&gt;&lt;</span><span class="s6">span</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"w-3 h-3 rounded-full bg-emerald-500 mr-2"</span><span class="s3">&gt;&lt;/</span><span class="s6">span</span><span class="s3">&gt;</span><span class="s4">O Type</span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s6">section</span><span class="s3">&gt;</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"grid lg:grid-cols-3 gap-8"</span><span class="s3">&gt;</span></p>
-<p class="p8"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s1">&lt;!-- Registration Form --&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"register"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"lg:col-span-1"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"bg-white p-6 rounded-3xl shadow-lg border border-slate-200 sticky top-24"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">h3</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-xl font-bold mb-4 flex items-center"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">i</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"fas fa-user-plus text-red-600 mr-2"</span><span class="s3">&gt;&lt;/</span><span class="s6">i</span><span class="s3">&gt;</span><span class="s1"> Quick Register</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s6">h3</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">form</span><span class="s1"> </span><span class="s2">id</span><span class="s3">=</span><span class="s5">"donorForm"</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"space-y-4"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;</span><span class="s6">label</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"block text-xs font-bold text-slate-500 uppercase mb-1"</span><span class="s3">&gt;</span><span class="s4">Full Name</span><span class="s3">&lt;/</span><span class="s6">label</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;</span><span class="s6">input</span><span class="s1"> </span><span class="s2">type</span><span class="s3">=</span><span class="s5">"text"</span><span class="s1"> </span><span class="s2">id</span><span class="s3">=</span><span class="s5">"name"</span><span class="s1"> </span><span class="s2">required</span><span class="s1"> </span><span class="s2">placeholder</span><span class="s3">=</span><span class="s5">"Enter name..."</span><span class="s1"><span class="Apple-converted-space"> </span></span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                                </span></span><span class="s2">class</span><span class="s3">=</span><span class="s1">"w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-red-500 outline-none transition"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;</span><span class="s6">label</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"block text-xs font-bold text-slate-500 uppercase mb-1"</span><span class="s3">&gt;</span><span class="s4">Blood Group</span><span class="s3">&lt;/</span><span class="s6">label</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;</span><span class="s6">select</span><span class="s1"> </span><span class="s2">id</span><span class="s3">=</span><span class="s5">"bloodGroup"</span><span class="s1"> </span><span class="s2">required</span><span class="s1"><span class="Apple-converted-space"> </span></span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                                </span></span><span class="s2">class</span><span class="s3">=</span><span class="s1">"w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-red-500 outline-none transition"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s3">&lt;</span><span class="s6">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s5">"A+"</span><span class="s3">&gt;</span><span class="s1">A+</span><span class="s3">&lt;/</span><span class="s6">option</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s3">&lt;</span><span class="s6">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s5">"A-"</span><span class="s3">&gt;</span><span class="s1">A-</span><span class="s3">&lt;/</span><span class="s6">option</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s3">&lt;</span><span class="s6">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s5">"B+"</span><span class="s3">&gt;</span><span class="s1">B+</span><span class="s3">&lt;/</span><span class="s6">option</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s3">&lt;</span><span class="s6">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s5">"B-"</span><span class="s3">&gt;</span><span class="s1">B-</span><span class="s3">&lt;/</span><span class="s6">option</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s3">&lt;</span><span class="s6">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s5">"AB+"</span><span class="s3">&gt;</span><span class="s1">AB+</span><span class="s3">&lt;/</span><span class="s6">option</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s3">&lt;</span><span class="s6">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s5">"AB-"</span><span class="s3">&gt;</span><span class="s1">AB-</span><span class="s3">&lt;/</span><span class="s6">option</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s3">&lt;</span><span class="s6">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s5">"O+"</span><span class="s3">&gt;</span><span class="s1">O+</span><span class="s3">&lt;/</span><span class="s6">option</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s3">&lt;</span><span class="s6">option</span><span class="s1"> </span><span class="s2">value</span><span class="s3">=</span><span class="s5">"O-"</span><span class="s3">&gt;</span><span class="s1">O-</span><span class="s3">&lt;/</span><span class="s6">option</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;/</span><span class="s6">select</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;</span><span class="s6">label</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"block text-xs font-bold text-slate-500 uppercase mb-1"</span><span class="s3">&gt;</span><span class="s4">Mobile Number (Optional)</span><span class="s3">&lt;/</span><span class="s6">label</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;</span><span class="s6">input</span><span class="s1"> </span><span class="s2">type</span><span class="s3">=</span><span class="s5">"tel"</span><span class="s1"> </span><span class="s2">id</span><span class="s3">=</span><span class="s5">"mobile"</span><span class="s1"> </span><span class="s2">placeholder</span><span class="s3">=</span><span class="s5">"01XXX-XXXXXX"</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                                </span></span><span class="s2">class</span><span class="s3">=</span><span class="s1">"w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-red-500 outline-none transition"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">button</span><span class="s1"> </span><span class="s2">type</span><span class="s3">=</span><span class="s5">"submit"</span><span class="s1"><span class="Apple-converted-space"> </span></span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                            </span></span><span class="s2">class</span><span class="s3">=</span><span class="s1">"w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded-xl transition shadow-lg shadow-red-200 active:scale-95"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>Add to Network</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;/</span><span class="s6">button</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s6">form</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p8"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s1">&lt;!-- List of Donors --&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"list"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"lg:col-span-2 space-y-4"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"flex justify-between items-center"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">h3</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-xl font-bold"</span><span class="s3">&gt;</span><span class="s1">Active Donors</span><span class="s3">&lt;/</span><span class="s6">h3</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">button</span><span class="s4"> </span><span class="s2">onclick</span><span class="s3">=</span><span class="s1">"clearAll()"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-xs text-slate-400 hover:text-red-500 underline"</span><span class="s3">&gt;</span><span class="s4">Clear All Data</span><span class="s3">&lt;/</span><span class="s6">button</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"donorList"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"grid sm:grid-cols-2 gap-4"</span><span class="s3">&gt;</span></p>
-<p class="p8"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s1">&lt;!-- Cards will appear here --&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s6">main</span><span class="s3">&gt;</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">footer</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"mt-20 py-10 bg-slate-900 text-slate-400 text-center text-sm"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s3">&gt;</span><span class="s1">&amp;copy; 2025 BloodLink Network. Designed for Portfolios.</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">footer</span><span class="s3">&gt;</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s1">script</span><span class="s3">&gt;</span></p>
-<p class="p8"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">// --- DATA LOGIC ---</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s7">let</span><span class="s1"> donors = </span><span class="s13">JSON</span><span class="s1">.parse(localStorage.getItem(</span><span class="s9">'bloodDonors'</span><span class="s1">)) || [</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>{ id: </span><span class="s14">1</span><span class="s1">, name: </span><span class="s9">"Admin Donor"</span><span class="s1">, bloodGroup: </span><span class="s9">"O-"</span><span class="s1">, mobile: </span><span class="s9">"999-000-111"</span><span class="s1"> },</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>{ id: </span><span class="s14">2</span><span class="s1">, name: </span><span class="s9">"Sample Receiver"</span><span class="s1">, bloodGroup: </span><span class="s9">"AB+"</span><span class="s1">, mobile: </span><span class="s9">"111-222-333"</span><span class="s1"> }</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>];</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s7">const</span><span class="s1"> compatibility = {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">"A+"</span><span class="s1">: [</span><span class="s9">"A+"</span><span class="s1">, </span><span class="s9">"A-"</span><span class="s1">, </span><span class="s9">"O+"</span><span class="s1">, </span><span class="s9">"O-"</span><span class="s1">],</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">"A-"</span><span class="s1">: [</span><span class="s9">"A-"</span><span class="s1">, </span><span class="s9">"O-"</span><span class="s1">],</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">"B+"</span><span class="s1">: [</span><span class="s9">"B+"</span><span class="s1">, </span><span class="s9">"B-"</span><span class="s1">, </span><span class="s9">"O+"</span><span class="s1">, </span><span class="s9">"O-"</span><span class="s1">],</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">"B-"</span><span class="s1">: [</span><span class="s9">"B-"</span><span class="s1">, </span><span class="s9">"O-"</span><span class="s1">],</span></p>
-<p class="p6"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s1">"AB+"</span><span class="s4">: [</span><span class="s1">"A+"</span><span class="s4">, </span><span class="s1">"A-"</span><span class="s4">, </span><span class="s1">"B+"</span><span class="s4">, </span><span class="s1">"B-"</span><span class="s4">, </span><span class="s1">"AB+"</span><span class="s4">, </span><span class="s1">"AB-"</span><span class="s4">, </span><span class="s1">"O+"</span><span class="s4">, </span><span class="s1">"O-"</span><span class="s4">],</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">"AB-"</span><span class="s1">: [</span><span class="s9">"A-"</span><span class="s1">, </span><span class="s9">"B-"</span><span class="s1">, </span><span class="s9">"AB-"</span><span class="s1">, </span><span class="s9">"O-"</span><span class="s1">],</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">"O+"</span><span class="s1">: [</span><span class="s9">"O+"</span><span class="s1">, </span><span class="s9">"O-"</span><span class="s1">],</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s9">"O-"</span><span class="s1">: [</span><span class="s9">"O-"</span><span class="s1">]</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>};</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s7">const</span><span class="s1"> colors = {</span></p>
-<p class="p6"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s1">"A"</span><span class="s4">: </span><span class="s1">"#ef4444"</span><span class="s4">, </span><span class="s1">"B"</span><span class="s4">: </span><span class="s1">"#3b82f6"</span><span class="s4">, </span><span class="s1">"AB"</span><span class="s4">: </span><span class="s1">"#a855f7"</span><span class="s4">, </span><span class="s1">"O"</span><span class="s4">: </span><span class="s1">"#10b981"</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>};</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s7">function</span><span class="s1"> canDonate(donorType, recipientType) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">return</span><span class="s1"> compatibility[recipientType].includes(donorType);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p8"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">// --- RENDER FUNCTIONS ---</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s7">function</span><span class="s1"> renderList() {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">const</span><span class="s1"> listEl = document.getElementById(</span><span class="s9">'donorList'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>listEl.innerHTML = </span><span class="s9">''</span><span class="s1">;</span></p>
-<p class="p7"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>donors.forEach(donor =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s7">const</span><span class="s1"> card = document.createElement(</span><span class="s9">'div'</span><span class="s1">);</span></p>
-<p class="p6"><span class="s4"><span class="Apple-converted-space">                </span>card.className = </span><span class="s1">"bg-white p-5 rounded-2xl shadow border border-slate-100 flex justify-between items-center"</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>card.innerHTML = </span><span class="s9">`</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="flex items-center space-x-4"&gt;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="w-12 h-12 rounded-full bg-red-100 text-red-600 flex items-center justify-center font-bold"&gt;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s4">${donor.bloodGroup}</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h4 class="font-bold text-slate-800"&gt;</span><span class="s4">${donor.name}</span><span class="s1">&lt;/h4&gt;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs text-slate-500 tracking-wide"&gt;</span><span class="s4">${donor.mobile || </span><span class="s1">'No contact provided'</span><span class="s4">}</span><span class="s1">&lt;/p&gt;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button onclick="removeDonor(</span><span class="s4">${donor.id}</span><span class="s1">)" class="text-slate-300 hover:text-red-500 p-2"&gt;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i class="fas fa-trash-alt"&gt;&lt;/i&gt;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">                </span>`</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>listEl.appendChild(card);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>updateGraph();</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s7">function</span><span class="s1"> removeDonor(id) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>donors = donors.filter(d =&gt; d.id !== id);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>save();</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>renderList();</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s7">function</span><span class="s1"> clearAll() {</span></p>
-<p class="p6"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s7">if</span><span class="s4">(confirm(</span><span class="s1">"Are you sure you want to clear all data?"</span><span class="s4">)) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>donors = [];</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>save();</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>renderList();</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s7">function</span><span class="s1"> save() {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>localStorage.setItem(</span><span class="s9">'bloodDonors'</span><span class="s1">, </span><span class="s13">JSON</span><span class="s1">.stringify(donors));</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p8"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">// --- FORM LOGIC ---</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>document.getElementById(</span><span class="s9">'donorForm'</span><span class="s1">).addEventListener(</span><span class="s9">'submit'</span><span class="s1">, (e) =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>e.preventDefault();</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">const</span><span class="s1"> newDonor = {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>id: </span><span class="s13">Date</span><span class="s1">.now(),</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>name: document.getElementById(</span><span class="s9">'name'</span><span class="s1">).value,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>bloodGroup: document.getElementById(</span><span class="s9">'bloodGroup'</span><span class="s1">).value,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>mobile: document.getElementById(</span><span class="s9">'mobile'</span><span class="s1">).value</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>donors.push(newDonor);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>save();</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>renderList();</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>e.target.reset();</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>});</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p8"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">// --- D3.js GRAPH LOGIC ---</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s7">function</span><span class="s1"> updateGraph() {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">const</span><span class="s1"> svg = d3.select(</span><span class="s9">"#network-graph"</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>svg.selectAll(</span><span class="s9">"*"</span><span class="s1">).remove();</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">const</span><span class="s1"> container = document.getElementById(</span><span class="s9">'chart-container'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">if</span><span class="s1">(!container) </span><span class="s7">return</span><span class="s1">;</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">const</span><span class="s1"> width = container.clientWidth;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">const</span><span class="s1"> height = </span><span class="s14">500</span><span class="s1">;</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">const</span><span class="s1"> links = [];</span></p>
-<p class="p8"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s1">// Create links based on compatibility</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">for</span><span class="s1"> (</span><span class="s7">let</span><span class="s1"> i = </span><span class="s14">0</span><span class="s1">; i &lt; donors.length; i++) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s7">for</span><span class="s1"> (</span><span class="s7">let</span><span class="s1"> j = </span><span class="s14">0</span><span class="s1">; j &lt; donors.length; j++) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s7">if</span><span class="s1"> (i === j) </span><span class="s7">continue</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s7">if</span><span class="s1"> (canDonate(donors[i].bloodGroup, donors[j].bloodGroup)) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>links.push({ source: donors[i].id, target: donors[j].id });</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">const</span><span class="s1"> simulation = d3.forceSimulation(donors)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.force(</span><span class="s9">"link"</span><span class="s1">, d3.forceLink(links).id(d =&gt; d.id).distance(</span><span class="s14">150</span><span class="s1">))</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.force(</span><span class="s9">"charge"</span><span class="s1">, d3.forceManyBody().strength(-</span><span class="s14">400</span><span class="s1">))</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.force(</span><span class="s9">"center"</span><span class="s1">, d3.forceCenter(width / </span><span class="s14">2</span><span class="s1">, height / </span><span class="s14">2</span><span class="s1">))</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.force(</span><span class="s9">"collision"</span><span class="s1">, d3.forceCollide().radius(</span><span class="s14">40</span><span class="s1">));</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">const</span><span class="s1"> link = svg.append(</span><span class="s9">"g"</span><span class="s1">)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.selectAll(</span><span class="s9">"line"</span><span class="s1">)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.data(links)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.enter().append(</span><span class="s9">"line"</span><span class="s1">)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.attr(</span><span class="s9">"class"</span><span class="s1">, </span><span class="s9">"link"</span><span class="s1">);</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">const</span><span class="s1"> node = svg.append(</span><span class="s9">"g"</span><span class="s1">)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.selectAll(</span><span class="s9">"g"</span><span class="s1">)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.data(donors)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.enter().append(</span><span class="s9">"g"</span><span class="s1">)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.attr(</span><span class="s9">"class"</span><span class="s1">, </span><span class="s9">"node"</span><span class="s1">)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.call(d3.drag()</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>.on(</span><span class="s9">"start"</span><span class="s1">, dragstarted)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>.on(</span><span class="s9">"drag"</span><span class="s1">, dragged)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>.on(</span><span class="s9">"end"</span><span class="s1">, dragended));</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>node.append(</span><span class="s9">"circle"</span><span class="s1">)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.attr(</span><span class="s9">"r"</span><span class="s1">, </span><span class="s14">25</span><span class="s1">)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.attr(</span><span class="s9">"fill"</span><span class="s1">, d =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s7">const</span><span class="s1"> base = d.bloodGroup.replace(</span><span class="s6">/[\+\-]/</span><span class="s7">g</span><span class="s1">, </span><span class="s9">''</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s7">return</span><span class="s1"> colors[base] || </span><span class="s9">"#94a3b8"</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>})</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.attr(</span><span class="s9">"stroke"</span><span class="s1">, </span><span class="s9">"#fff"</span><span class="s1">)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.attr(</span><span class="s9">"stroke-width"</span><span class="s1">, </span><span class="s14">2</span><span class="s1">);</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>node.append(</span><span class="s9">"text"</span><span class="s1">)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.attr(</span><span class="s9">"class"</span><span class="s1">, </span><span class="s9">"node-label"</span><span class="s1">)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.attr(</span><span class="s9">"dy"</span><span class="s1">, -</span><span class="s14">5</span><span class="s1">)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.text(d =&gt; d.name.split(</span><span class="s9">' '</span><span class="s1">)[</span><span class="s14">0</span><span class="s1">]);</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>node.append(</span><span class="s9">"text"</span><span class="s1">)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.attr(</span><span class="s9">"class"</span><span class="s1">, </span><span class="s9">"node-label"</span><span class="s1">)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.attr(</span><span class="s9">"dy"</span><span class="s1">, </span><span class="s14">12</span><span class="s1">)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.attr(</span><span class="s9">"font-size"</span><span class="s1">, </span><span class="s9">"10px"</span><span class="s1">)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.attr(</span><span class="s9">"fill"</span><span class="s1">, </span><span class="s9">"#fff"</span><span class="s1">)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>.text(d =&gt; d.bloodGroup);</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>simulation.on(</span><span class="s9">"tick"</span><span class="s1">, () =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>link</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>.attr(</span><span class="s9">"x1"</span><span class="s1">, d =&gt; d.source.x)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>.attr(</span><span class="s9">"y1"</span><span class="s1">, d =&gt; d.source.y)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>.attr(</span><span class="s9">"x2"</span><span class="s1">, d =&gt; d.target.x)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>.attr(</span><span class="s9">"y2"</span><span class="s1">, d =&gt; d.target.y);</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>node</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>.attr(</span><span class="s9">"transform"</span><span class="s1">, d =&gt; </span><span class="s9">`translate(</span><span class="s1">${d.x}</span><span class="s9">,</span><span class="s1">${d.y}</span><span class="s9">)`</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">function</span><span class="s1"> dragstarted(event, d) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s7">if</span><span class="s1"> (!event.active) simulation.alphaTarget(</span><span class="s14">0.3</span><span class="s1">).restart();</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>d.fx = d.x; d.fy = d.y;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">function</span><span class="s1"> dragged(event, d) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>d.fx = event.x; d.fy = event.y;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">function</span><span class="s1"> dragended(event, d) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s7">if</span><span class="s1"> (!event.active) simulation.alphaTarget(</span><span class="s14">0</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>d.fx = </span><span class="s7">null</span><span class="s1">; d.fy = </span><span class="s7">null</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p7"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>window.onload = renderList;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>window.onresize = updateGraph;</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">script</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3">&lt;/</span><span class="s1">body</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3">&lt;/</span><span class="s1">html</span><span class="s3">&gt;</span></p>
+<body class="text-slate-800">
+
+    <!-- Navbar -->
+    <nav class="bg-red-600 text-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-hand-holding-medical text-2xl"></i>
+                <span class="text-xl font-bold tracking-tight">Fakirhat BloodLink</span>
+            </div>
+            <!-- Navigation links removed as requested -->
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto p-4 lg:p-8 space-y-12">
+        
+        <!-- Hero & Graph Section -->
+        <section id="network" class="space-y-6">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold text-slate-900">Blood Connection</h2>
+                <p class="text-slate-500 mt-2">Visualizing connections: lines show who can donate to whom.</p>
+            </div>
+            
+            <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden relative">
+                <div id="chart-container" class="w-full h-[500px] bg-slate-50">
+                    <svg id="network-graph" class="w-full h-full"></svg>
+                </div>
+                <!-- Legend -->
+                <div class="absolute bottom-4 left-4 glass p-4 rounded-2xl border border-slate-200 text-xs space-y-2">
+                    <div class="font-bold mb-2 text-slate-900">Blood Type Key</div>
+                    <div class="grid grid-cols-2 gap-x-4 gap-y-1">
+                        <div class="flex items-center"><span class="w-3 h-3 rounded-full bg-red-500 mr-2"></span>A Type</div>
+                        <div class="flex items-center"><span class="w-3 h-3 rounded-full bg-blue-500 mr-2"></span>B Type</div>
+                        <div class="flex items-center"><span class="w-3 h-3 rounded-full bg-purple-500 mr-2"></span>AB Type</div>
+                        <div class="flex items-center"><span class="w-3 h-3 rounded-full bg-emerald-500 mr-2"></span>O Type</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid lg:grid-cols-3 gap-8">
+            <!-- Registration Form -->
+            <div id="register" class="lg:col-span-1">
+                <div class="bg-white p-6 rounded-3xl shadow-lg border border-slate-200 sticky top-24">
+                    <h3 class="text-xl font-bold mb-4 flex items-center">
+                        <i class="fas fa-user-plus text-red-600 mr-2"></i> Quick Register
+                    </h3>
+                    <form id="donorForm" class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-500 uppercase mb-1">Full Name</label>
+                            <input type="text" id="name" required placeholder="Enter name..." 
+                                class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-red-500 outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-500 uppercase mb-1">Blood Group</label>
+                            <select id="bloodGroup" required 
+                                class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-red-500 outline-none transition">
+                                <option value="A+">A+</option>
+                                <option value="A-">A-</option>
+                                <option value="B+">B+</option>
+                                <option value="B-">B-</option>
+                                <option value="AB+">AB+</option>
+                                <option value="AB-">AB-</option>
+                                <option value="O+">O+</option>
+                                <option value="O-">O-</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-500 uppercase mb-1">Mobile Number (Optional)</label>
+                            <input type="tel" id="mobile" placeholder="01XXX-XXXXXX"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-red-500 outline-none transition">
+                        </div>
+                        <button type="submit" 
+                            class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded-xl transition shadow-lg shadow-red-200 active:scale-95">
+                            Add to Network
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- List of Donors -->
+            <div id="list" class="lg:col-span-2 space-y-4">
+                <div class="flex justify-between items-center">
+                    <h3 class="text-xl font-bold">Active Donors</h3>
+                    <button onclick="clearAll()" class="text-xs text-slate-400 hover:text-red-500 underline">Clear All Data</button>
+                </div>
+                <div id="donorList" class="grid sm:grid-cols-2 gap-4">
+                    <!-- Cards will appear here -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="mt-20 py-10 bg-slate-900 text-slate-400 text-center text-sm">
+        <p>&copy; 2025 BloodLink Network. Designed for Portfolios.</p>
+    </footer>
+
+    <script>
+        // --- DATA LOGIC ---
+        let donors = JSON.parse(localStorage.getItem('bloodDonors')) || [
+            { id: 1, name: "Admin Donor", bloodGroup: "O-", mobile: "999-000-111" },
+            { id: 2, name: "Sample Receiver", bloodGroup: "AB+", mobile: "111-222-333" }
+        ];
+
+        const compatibility = {
+            "A+": ["A+", "A-", "O+", "O-"],
+            "A-": ["A-", "O-"],
+            "B+": ["B+", "B-", "O+", "O-"],
+            "B-": ["B-", "O-"],
+            "AB+": ["A+", "A-", "B+", "B-", "AB+", "AB-", "O+", "O-"],
+            "AB-": ["A-", "B-", "AB-", "O-"],
+            "O+": ["O+", "O-"],
+            "O-": ["O-"]
+        };
+
+        const colors = {
+            "A": "#ef4444", "B": "#3b82f6", "AB": "#a855f7", "O": "#10b981"
+        };
+
+        function canDonate(donorType, recipientType) {
+            return compatibility[recipientType].includes(donorType);
+        }
+
+        // --- RENDER FUNCTIONS ---
+
+        function renderList() {
+            const listEl = document.getElementById('donorList');
+            listEl.innerHTML = '';
+            
+            donors.forEach(donor => {
+                const card = document.createElement('div');
+                card.className = "bg-white p-5 rounded-2xl shadow border border-slate-100 flex justify-between items-center";
+                card.innerHTML = `
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 rounded-full bg-red-100 text-red-600 flex items-center justify-center font-bold">
+                            ${donor.bloodGroup}
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-800">${donor.name}</h4>
+                            <p class="text-xs text-slate-500 tracking-wide">${donor.mobile || 'No contact provided'}</p>
+                        </div>
+                    </div>
+                    <button onclick="removeDonor(${donor.id})" class="text-slate-300 hover:text-red-500 p-2">
+                        <i class="fas fa-trash-alt"></i>
+                    </button>
+                `;
+                listEl.appendChild(card);
+            });
+            updateGraph();
+        }
+
+        function removeDonor(id) {
+            donors = donors.filter(d => d.id !== id);
+            save();
+            renderList();
+        }
+
+        function clearAll() {
+            if(confirm("Are you sure you want to clear all data?")) {
+                donors = [];
+                save();
+                renderList();
+            }
+        }
+
+        function save() {
+            localStorage.setItem('bloodDonors', JSON.stringify(donors));
+        }
+
+        // --- FORM LOGIC ---
+
+        document.getElementById('donorForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const newDonor = {
+                id: Date.now(),
+                name: document.getElementById('name').value,
+                bloodGroup: document.getElementById('bloodGroup').value,
+                mobile: document.getElementById('mobile').value
+            };
+            donors.push(newDonor);
+            save();
+            renderList();
+            e.target.reset();
+        });
+
+        // --- D3.js GRAPH LOGIC ---
+
+        function updateGraph() {
+            const svg = d3.select("#network-graph");
+            svg.selectAll("*").remove();
+
+            const container = document.getElementById('chart-container');
+            if(!container) return;
+
+            const width = container.clientWidth;
+            const height = 500;
+
+            const links = [];
+            // Create links based on compatibility
+            for (let i = 0; i < donors.length; i++) {
+                for (let j = 0; j < donors.length; j++) {
+                    if (i === j) continue;
+                    if (canDonate(donors[i].bloodGroup, donors[j].bloodGroup)) {
+                        links.push({ source: donors[i].id, target: donors[j].id });
+                    }
+                }
+            }
+
+            const simulation = d3.forceSimulation(donors)
+                .force("link", d3.forceLink(links).id(d => d.id).distance(150))
+                .force("charge", d3.forceManyBody().strength(-400))
+                .force("center", d3.forceCenter(width / 2, height / 2))
+                .force("collision", d3.forceCollide().radius(40));
+
+            const link = svg.append("g")
+                .selectAll("line")
+                .data(links)
+                .enter().append("line")
+                .attr("class", "link");
+
+            const node = svg.append("g")
+                .selectAll("g")
+                .data(donors)
+                .enter().append("g")
+                .attr("class", "node")
+                .call(d3.drag()
+                    .on("start", dragstarted)
+                    .on("drag", dragged)
+                    .on("end", dragended));
+
+            node.append("circle")
+                .attr("r", 25)
+                .attr("fill", d => {
+                    const base = d.bloodGroup.replace(/[\+\-]/g, '');
+                    return colors[base] || "#94a3b8";
+                })
+                .attr("stroke", "#fff")
+                .attr("stroke-width", 2);
+
+            node.append("text")
+                .attr("class", "node-label")
+                .attr("dy", -5)
+                .text(d => d.name.split(' ')[0]);
+
+            node.append("text")
+                .attr("class", "node-label")
+                .attr("dy", 12)
+                .attr("font-size", "10px")
+                .attr("fill", "#fff")
+                .text(d => d.bloodGroup);
+
+            simulation.on("tick", () => {
+                link
+                    .attr("x1", d => d.source.x)
+                    .attr("y1", d => d.source.y)
+                    .attr("x2", d => d.target.x)
+                    .attr("y2", d => d.target.y);
+
+                node
+                    .attr("transform", d => `translate(${d.x},${d.y})`);
+            });
+
+            function dragstarted(event, d) {
+                if (!event.active) simulation.alphaTarget(0.3).restart();
+                d.fx = d.x; d.fy = d.y;
+            }
+            function dragged(event, d) {
+                d.fx = event.x; d.fy = event.y;
+            }
+            function dragended(event, d) {
+                if (!event.active) simulation.alphaTarget(0);
+                d.fx = null; d.fy = null;
+            }
+        }
+
+        window.onload = renderList;
+        window.onresize = updateGraph;
+    </script>
 </body>
 </html>
